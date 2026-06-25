@@ -1,4 +1,4 @@
-# Hi 👋, I'm Pravallika Sujatha
+# Hi 👋, I'm Pravallika 
 
 ### Aspiring Software Engineer | AI & ML Enthusiast | Web Developer
 
